@@ -3,6 +3,12 @@ Not Art
 
 <small>not a nim programmer</small>
 
+## Usage
+in the root of the project use
+```
+nimble run
+```
+
 ## Goal
 An implementation of random art.
 
